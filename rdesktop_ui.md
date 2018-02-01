@@ -1,4 +1,4 @@
-**rdesktop** is a terminal program which creates a X11 window to for a graphical remote session. rdesktop does not provide an graphical user interface, see bug #140, which introduces a few restrictions when using rdesktop in a graphical desktop environment. To control rdesktop it uses command line arguments and text prompts where you as user provides servername, authentication credentials and other various options.
+**rdesktop** is a terminal program which creates a X11 window to for a graphical remote session. rdesktop does not provide an graphical user interface, see issue #140, which introduces a few restrictions when using rdesktop in a graphical desktop environment. To control rdesktop it uses command line arguments and text prompts where you as user provides servername, authentication credentials and other various options.
 
 A work around for issue #140 is to create wrapper script for rdesktop binary that provides the needed graphical input fields for example; username  and password, that is then captured and used for the launch of rdesktop.
 
