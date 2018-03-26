@@ -19,6 +19,7 @@ LAB.EXAMPLE.COM = {
 }
 
 [domain_realm]
+.lab.example.com = LAB.EXAMPLE.COM
 lab.example.com = LAB.EXAMPLE.COM
 ```
 
