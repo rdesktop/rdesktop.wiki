@@ -1,8 +1,8 @@
 # rdesktop users
 
- - [How to enable and use network level authentication (NLA)](https://github.com/rdesktop/rdesktop/wiki/network_level_authentication)
+ - [How to enable and use network level authentication (NLA)](https://github.com/rdesktop/rdesktop/wiki/Network-Level-Authentication-(NLA))
 
- - [How do I use rdesktop in a graphical environment without console?](https://github.com/rdesktop/rdesktop/wiki/Network-Level-Authentication-(NLA))
+ - [How do I use rdesktop in a graphical environment without console?](https://github.com/rdesktop/rdesktop/wiki/rdesktop-in-a-graphical-environment)
 
 # rdesktop developers
 
