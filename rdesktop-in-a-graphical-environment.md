@@ -1,8 +1,8 @@
-**rdesktop** is a terminal program which creates a X11 window to for a graphical remote session. rdesktop does not provide an graphical user interface, see issue [#140](https://github.com/rdesktop/rdesktop/issues/140), which introduces a few restrictions when using rdesktop in a graphical desktop environment. To control rdesktop it uses command line arguments and text prompts where you as user provides servername, authentication credentials and other various options.
+**rdesktop** is a terminal program which creates an X11 window to/for a graphical remote session. rdesktop does not provide a graphical user interface, see issue [#140](https://github.com/rdesktop/rdesktop/issues/140), which introduces a few restrictions when using rdesktop in a graphical desktop environment. To control rdesktop it uses command line arguments and text prompts where you as user provides servername, authentication credentials and other various options.
 
-A work around for issue [#140](https://github.com/rdesktop/rdesktop/issues/140) is to create wrapper script for rdesktop binary that provides the needed graphical input fields for example; username  and password, that is then captured and used for the launch of rdesktop.
+A work around for issue [#140](https://github.com/rdesktop/rdesktop/issues/140) is to create a wrapper script for the rdesktop binary that provides the needed graphical input fields for example; username  and password, that is then captured and used for the launch of rdesktop.
 
-Here follows two examples, the first examples uses the currently logged on user and shows an dialog prompt for password to be used for authentication against remote server. The first example requires that `gnome-ssh-askpass` is installed, which is part of ssh client installation
+Here follows two examples, the first example uses the currently logged on user and shows a dialog prompt for password to be used for authentication against remote server. The first example requires that `gnome-ssh-askpass` is installed, which is part of ssh client installation
 
 /usr/local/bin/rdesktop-askpass.sh
 ```
@@ -15,7 +15,7 @@ Example usage where current logged on user is used for authentication in specifi
 # rdesktop-askpass.sh -d MYDOMAIN rds_server.local
 ```
 
-The second example, is a script which shows a dialog were you enter username and password used for authentication against the remote server. It requires the zenity binary for showing a graphical dialog.
+The second example, is a script which shows a dialog in which you enter username and password used for authentication against the remote server. It requires the zenity binary for showing a graphical dialog.
 
 /usr/local/bin/rdesktop-auth.sh
 ```
